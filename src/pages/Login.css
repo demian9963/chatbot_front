@@ -1,0 +1,220 @@
+.login-page {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ---- Branding Side ---- */
+.login-branding {
+  flex: 1;
+  background: var(--bg-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-branding__content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: var(--space-2xl);
+}
+
+.login-branding__logo {
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius-xl);
+  background: var(--gradient-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 2.2rem;
+  color: white;
+  margin: 0 auto var(--space-lg);
+  box-shadow: 0 8px 32px rgba(124, 58, 237, 0.4);
+  animation: fadeIn 0.6s ease;
+}
+
+.login-branding__title {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  animation: fadeIn 0.6s ease 0.1s forwards;
+  opacity: 0;
+}
+
+.login-branding__subtitle {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-top: var(--space-sm);
+  animation: fadeIn 0.6s ease 0.2s forwards;
+  opacity: 0;
+}
+
+.login-branding__feature {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: var(--space-xl);
+  padding: 10px 20px;
+  background: rgba(124, 58, 237, 0.1);
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  border-radius: var(--radius-full);
+  color: var(--accent-purple-light);
+  font-size: 0.82rem;
+  font-weight: 500;
+  animation: fadeIn 0.6s ease 0.3s forwards;
+  opacity: 0;
+}
+
+/* Floating orbs */
+.login-branding__orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.25;
+}
+
+.login-branding__orb--1 {
+  width: 300px;
+  height: 300px;
+  background: #7c3aed;
+  top: -50px;
+  left: -80px;
+}
+
+.login-branding__orb--2 {
+  width: 200px;
+  height: 200px;
+  background: #f59e0b;
+  bottom: -40px;
+  right: -60px;
+}
+
+.login-branding__orb--3 {
+  width: 150px;
+  height: 150px;
+  background: #7c3aed;
+  bottom: 30%;
+  left: 60%;
+}
+
+/* ---- Form Side ---- */
+.login-form-side {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2xl);
+  background: var(--bg-primary);
+}
+
+.login-form {
+  width: 100%;
+  max-width: 400px;
+  animation: slideInRight 0.5s ease;
+}
+
+.login-form__header {
+  margin-bottom: var(--space-xl);
+}
+
+.login-form__title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.login-form__subtitle {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-top: var(--space-xs);
+}
+
+.login-form__field {
+  margin-bottom: var(--space-lg);
+}
+
+.login-form__field label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-sm);
+}
+
+.login-form__field input {
+  width: 100%;
+}
+
+.login-form__password-wrap {
+  position: relative;
+}
+
+.login-form__password-wrap input {
+  padding-right: 44px;
+}
+
+.login-form__eye {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color var(--transition-fast);
+}
+
+.login-form__eye:hover {
+  color: var(--text-primary);
+}
+
+.login-form__hint {
+  text-align: center;
+  margin-top: var(--space-lg);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  padding: 8px 16px;
+  background: rgba(124, 58, 237, 0.06);
+  border: 1px solid rgba(124, 58, 237, 0.1);
+  border-radius: var(--radius-md);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .login-page {
+    flex-direction: column;
+  }
+
+  .login-branding {
+    padding: var(--space-xl);
+    min-height: 200px;
+  }
+
+  .login-branding__logo {
+    width: 56px;
+    height: 56px;
+    font-size: 1.6rem;
+  }
+
+  .login-branding__title {
+    font-size: 1.8rem;
+  }
+
+  .login-branding__feature {
+    display: none;
+  }
+
+  .login-form-side {
+    padding: var(--space-lg);
+  }
+}

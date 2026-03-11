@@ -1,0 +1,217 @@
+.venta-detalle {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.venta-detalle__topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Grid */
+.venta-detalle__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+}
+
+/* Cards */
+.venta-detalle__card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+}
+
+.venta-detalle__section-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--space-lg);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Fields */
+.venta-detalle__fields {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.venta-detalle__field {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--accent-purple-light);
+}
+
+.venta-detalle__field > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.venta-detalle__label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.venta-detalle__value {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+/* Amount */
+.venta-detalle__amount-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: var(--space-lg);
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--border-color);
+}
+
+.venta-detalle__amount-row > span:first-child {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.venta-detalle__amount {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--accent-gold);
+}
+
+/* Status info */
+.venta-detalle__status-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: var(--space-md);
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.venta-detalle__status-info--approved {
+  background: var(--status-approved-bg);
+  color: var(--status-approved);
+}
+
+.venta-detalle__status-info--rejected {
+  background: var(--status-rejected-bg);
+  color: var(--status-rejected);
+}
+
+.venta-detalle__motivo {
+  margin-top: 4px;
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+
+/* Actions */
+.venta-detalle__actions {
+  display: flex;
+  gap: var(--space-md);
+  margin-top: var(--space-md);
+}
+
+/* Comprobante */
+.venta-detalle__img-wrap {
+  text-align: center;
+}
+
+.venta-detalle__img {
+  max-width: 100%;
+  max-height: 400px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.venta-detalle__img:hover {
+  transform: scale(1.02);
+  box-shadow: var(--shadow-glow);
+}
+
+.venta-detalle__img-hint {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+
+.venta-detalle__no-img {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: var(--space-2xl);
+  color: var(--text-muted);
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+}
+
+/* Modal Styles */
+.venta-detalle__modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.venta-detalle__modal-body p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.venta-detalle__modal-sub {
+  font-size: 0.82rem !important;
+  color: var(--text-muted) !important;
+}
+
+.venta-detalle__modal-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.venta-detalle__modal-field label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.venta-detalle__modal-field textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.venta-detalle__modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .venta-detalle__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .venta-detalle__actions {
+    flex-direction: column;
+  }
+}

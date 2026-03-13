@@ -1,0 +1,52 @@
+{
+  "hash": "b73cba34",
+  "configHash": "864355ad",
+  "lockfileHash": "5e7c6f35",
+  "browserHash": "a9ae9581",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/.pnpm/react@19.2.4/node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "e02072ff",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/.pnpm/react-dom@19.2.4_react@19.2.4/node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "3aa1a268",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../node_modules/.pnpm/react-router-dom@7.13.1_rea_51be5742dbbdbf36bac0195d0bbde42d/node_modules/react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "7dc8fdc5",
+      "needsInterop": false
+    },
+    "react-hot-toast": {
+      "src": "../../node_modules/.pnpm/react-hot-toast@2.6.0_react_072825f278682551d938cdeee8eba691/node_modules/react-hot-toast/dist/index.mjs",
+      "file": "react-hot-toast.js",
+      "fileHash": "1dbb5c30",
+      "needsInterop": false
+    },
+    "zustand": {
+      "src": "../../node_modules/.pnpm/zustand@5.0.11_@types+react@19.2.14_react@19.2.4/node_modules/zustand/esm/index.mjs",
+      "file": "zustand.js",
+      "fileHash": "dd405b04",
+      "needsInterop": false
+    },
+    "lucide-react": {
+      "src": "../../node_modules/.pnpm/lucide-react@0.475.0_react@19.2.4/node_modules/lucide-react/dist/esm/lucide-react.js",
+      "file": "lucide-react.js",
+      "fileHash": "b21cd181",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-7KWM2ZGG": {
+      "file": "chunk-7KWM2ZGG.js"
+    },
+    "chunk-GALUHS2X": {
+      "file": "chunk-GALUHS2X.js"
+    }
+  }
+}

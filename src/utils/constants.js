@@ -13,6 +13,6 @@ export const ESTADO_CONFIG = {
 export const ROUTES = {
   LOGIN: '/login',
   DASHBOARD: '/',
-  VENTAS: '/ventas',
+  HISTORIAL: '/historial',
   VENTA_DETALLE: '/ventas/:id',
 }

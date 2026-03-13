@@ -1,14 +1,14 @@
 import { NavLink, useLocation } from 'react-router-dom'
-import { LayoutDashboard, ShoppingBag, LogOut } from 'lucide-react'
+import { LayoutDashboard, ShoppingBag, LogOut, X } from 'lucide-react'
 import useAuthStore from '../../store/useAuthStore'
 import './Sidebar.css'
 
 const NAV_ITEMS = [
   { path: '/', label: 'Dashboard', icon: LayoutDashboard },
-  { path: '/ventas', label: 'Ventas', icon: ShoppingBag },
+  { path: '/historial', label: 'Historial', icon: ShoppingBag },
 ]
 
-export default function Sidebar() {
+export default function Sidebar({ isOpen, onClose }) {
   const { user, logout } = useAuthStore()
   const location = useLocation()
 
@@ -18,7 +18,7 @@ export default function Sidebar() {
   }
 
   return (
-    <aside className="sidebar">
+    <aside className={`sidebar ${isOpen ? 'sidebar--open' : ''}`}>
       {/* Brand */}
       <div className="sidebar__brand">
         <div className="sidebar__logo">A</div>
@@ -26,6 +26,13 @@ export default function Sidebar() {
           <span className="sidebar__brand-name">Aurelia</span>
           <span className="sidebar__brand-sub">Dashboard</span>
         </div>
+        <button 
+          className="sidebar__close hidden-desktop" 
+          onClick={onClose}
+          aria-label="Cerrar menú"
+        >
+          <X size={20} />
+        </button>
       </div>
 
       {/* Navigation */}

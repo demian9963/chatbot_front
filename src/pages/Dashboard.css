@@ -7,15 +7,14 @@
 /* KPI Cards */
 .dashboard__kpis {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: var(--space-lg);
 }
 
 /* Charts */
 .dashboard__charts {
-  display: grid;
-  grid-template-columns: 2fr 1fr;
-  gap: var(--space-lg);
+  display: block;
+  width: 100%;
 }
 
 /* Recent / Table */
@@ -111,12 +110,9 @@
 }
 
 /* Responsive */
-@media (max-width: 1200px) {
+@media (max-width: 1024px) {
   .dashboard__kpis {
     grid-template-columns: repeat(2, 1fr);
-  }
-  .dashboard__charts {
-    grid-template-columns: 1fr;
   }
 }
 

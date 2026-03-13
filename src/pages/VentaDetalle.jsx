@@ -30,7 +30,7 @@ export default function VentaDetalle() {
       setVenta(data)
     } catch (err) {
       toast.error('Venta no encontrada')
-      navigate('/ventas')
+      navigate('/historial')
     } finally {
       setLoading(false)
     }
@@ -82,9 +82,9 @@ export default function VentaDetalle() {
           variant="ghost"
           size="sm"
           icon={ArrowLeft}
-          onClick={() => navigate('/ventas')}
+          onClick={() => navigate('/historial')}
         >
-          Volver a Ventas
+          Volver al Historial
         </Button>
         <Badge estado={venta.estado} />
       </div>

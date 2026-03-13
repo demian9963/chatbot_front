@@ -1,6 +1,7 @@
 .dashboard-layout {
   display: flex;
   min-height: 100vh;
+  position: relative;
 }
 
 .dashboard-layout__main {
@@ -9,6 +10,7 @@
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  transition: margin-left var(--transition-base);
 }
 
 .dashboard-layout__content {
@@ -17,12 +19,35 @@
   overflow-y: auto;
 }
 
+.dashboard-layout__backdrop {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-layout__content {
+    padding: var(--space-lg);
+  }
+}
+
 @media (max-width: 768px) {
   .dashboard-layout__main {
-    margin-left: var(--sidebar-collapsed);
+    margin-left: 0;
   }
 
   .dashboard-layout__content {
     padding: var(--space-md);
+  }
+
+  .dashboard-layout__backdrop {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(15, 15, 26, 0.7);
+    backdrop-filter: blur(4px);
+    z-index: 90;
+    animation: fadeIn 0.3s ease forwards;
   }
 }

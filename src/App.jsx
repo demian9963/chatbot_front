@@ -3,7 +3,7 @@ import useAuthStore from './store/useAuthStore'
 import DashboardLayout from './components/layout/DashboardLayout'
 import Login from './pages/Login'
 import Dashboard from './pages/Dashboard'
-import Ventas from './pages/Ventas'
+import Historial from './pages/Historial'
 import VentaDetalle from './pages/VentaDetalle'
 
 function ProtectedRoute({ children }) {
@@ -40,7 +40,7 @@ export default function App() {
         }
       >
         <Route index element={<Dashboard />} />
-        <Route path="ventas" element={<Ventas />} />
+        <Route path="historial" element={<Historial />} />
         <Route path="ventas/:id" element={<VentaDetalle />} />
       </Route>
 

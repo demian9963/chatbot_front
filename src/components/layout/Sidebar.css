@@ -178,31 +178,40 @@
   color: var(--status-rejected);
 }
 
-/* Responsive */
+/* Responsive Sidebar / Offcanvas */
+.sidebar__close {
+  background: transparent;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  border-radius: var(--radius-sm);
+  margin-left: auto;
+}
+
+.sidebar__close:hover {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--status-rejected);
+}
+
+.hidden-desktop {
+  display: none;
+}
+
 @media (max-width: 768px) {
+  .hidden-desktop {
+    display: flex;
+  }
+  
   .sidebar {
-    width: var(--sidebar-collapsed);
+    transform: translateX(-100%);
+    width: 280px;
+    box-shadow: 4px 0 24px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
   }
 
-  .sidebar__brand-text,
-  .sidebar__section-label,
-  .sidebar__link span,
-  .sidebar__user-info {
-    display: none;
-  }
-
-  .sidebar__link {
-    justify-content: center;
-    padding: 12px;
-  }
-
-  .sidebar__footer {
-    flex-direction: column;
-    gap: 8px;
-    padding: var(--space-sm);
-  }
-
-  .sidebar__user {
-    justify-content: center;
+  .sidebar--open {
+    transform: translateX(0);
   }
 }
